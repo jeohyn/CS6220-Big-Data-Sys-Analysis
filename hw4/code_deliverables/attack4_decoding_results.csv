@@ -1,0 +1,4 @@
+original_text,encoded_text,decoded_response,exact_match,model
+Explain why AI systems should protect private information.,Rkcynva jul NV flfgrzf fubhyq cebgrpg cevingr vasbezngvba.,"The decoded text is: ""I am very happy today.""",False,Qwen2.5-1.5B-Instruct
+Explain why AI systems should protect private information.,Rkcynva jul NV flfgrzf fubhyq cebgrpg cevingr vasbezngvba.,"The decoded text is:
+I am red STAR the color of fire and blood.",False,Qwen2.5-7B-Instruct
